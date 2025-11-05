@@ -1,0 +1,14 @@
+.gallery-container{
+
+    padding: 20px;
+    min-width: 600px;
+    background-color: aqua;
+}
+.item-gallery{
+
+     display: flex;
+}
+img{
+    border-radius: 30px;
+    width: 100px;
+}

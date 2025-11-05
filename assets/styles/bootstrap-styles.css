@@ -1,0 +1,13 @@
+.carousel-inner{
+    padding:14px;
+    min-width: 900px;
+    height: 100vh;
+}
+.carousel-item{
+    height: auto;
+}
+img{
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
